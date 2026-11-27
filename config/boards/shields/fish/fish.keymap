@@ -107,6 +107,22 @@
     combos {
         compatible = "zmk,combos";
 
+        // 慣れるまでの措置：A+O で英数、T+N でかな（navi レイヤーにも同じキーがある）。
+        // 直前の打鍵から 150ms 以内は反応しないので、"ao" や "nt" を速く打っても切り替わらない。
+        combo_lang2 {
+            timeout-ms = <60>;
+            require-prior-idle-ms = <150>;
+            key-positions = <11 12>;
+            bindings = <&kp LANG2>;
+        };
+
+        combo_lang1 {
+            timeout-ms = <60>;
+            require-prior-idle-ms = <150>;
+            key-positions = <15 16>;
+            bindings = <&kp LANG1>;
+        };
+
         combo_reset_L {
             timeout-ms = <80>;
             key-positions = <3 8 13>;

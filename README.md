@@ -10,6 +10,15 @@
 ### [Kconfig.defconfig](config/boards/shields/fish/Kconfig.defconfig)
 親機の左右を変えることができます。  
 
+## キーマップの図
+[keymap.svg](keymap.svg) は fish.keymap の Windows 用レイヤーから生成しています。キーマップを変えたら、次のコマンドで作り直してください（Python 3 だけで動きます）。
+
+```sh
+./scripts/render-keymap-svg
+```
+
+![キーマップ](keymap.svg)
+
 ## Run GitHub Actions locally
 GitHub CI builds firmware through `.github/workflows/build.yml`, which calls ZMK's reusable user-config workflow. Local runs use `.github/workflows/local-build.yml`, which mirrors the same `build.yaml` entries in the ZMK build container and writes firmware files directly to disk.
 

@@ -84,6 +84,14 @@
             bindings = <&bootloader>;
         };
 
+        // Clear the current BT profile only on the system layer by pressing
+        // the top-left 3 keys together, so it is hard to trigger by accident.
+        combo_bt_clr {
+            key-positions = <0 1 2>;
+            layers = <6>;
+            bindings = <&bt BT_CLR>;
+        };
+
         combo_studio_unlock {
             key-positions = <20 21 22 23>;
             bindings = <&studio_unlock>;
@@ -154,7 +162,7 @@
 
         layer_system {
             bindings = <
-                        &bt BT_SEL 4 &bt BT_CLR &bt BT_CLR_ALL &out OUT_TOG     &tog 3      &kp INS     &kp HOME    &kp PG_UP   
+                        &bt BT_SEL 4 &none      &none       &out OUT_TOG        &tog 3     &kp INS     &kp HOME    &kp PG_UP   
 &kp F1      &bt BT_SEL 0 &bt BT_SEL 1 &bt BT_SEL 2 &bt BT_SEL 3 &kp F6          &kp F7      &kp DEL     &kp END     &kp PG_DN   &kp K_APP   &kp F12     
             &kp F2      &kp F3      &kp F4      &kp F5                                      &kp F8      &kp F9      &kp F10     &kp F11     
                                                 &none       &none               &none       &none       

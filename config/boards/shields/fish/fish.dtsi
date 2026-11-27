@@ -24,6 +24,8 @@
         compatible = "zmk,kscan-gpio-matrix";
         label = "KSCAN";
         diode-direction = "row2col";
+        // ディープスリープ中にキー入力で起きられるようにする
+        wakeup-source;
     };
 
 };

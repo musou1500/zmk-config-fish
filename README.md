@@ -5,7 +5,7 @@
 ## 書き換えていいファイル  
 ### [fish.keymap](config/boards/shields/fish/fish.keymap)  
 キーの割り当てや入力の内容を設定できます。このファイルを視覚的に編集できる[キーマップエディター](https://o24.works/fish/editor/)も活用してください。  
-### [fish.conf](config/boards/shields/fish/fish.conf)  
+### [fish.conf](config/fish.conf)  
 スリープ時間、検出名など、キーボード本体の挙動を設定できます。  
 ### [Kconfig.defconfig](config/boards/shields/fish/Kconfig.defconfig)
 親機の左右を変えることができます。  

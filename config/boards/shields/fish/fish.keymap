@@ -70,9 +70,9 @@
             bindings = <&kp>, <&kp>;
         };
 
-        // 親指の修飾キー（Tab/Shift と Enter/Ctrl）。
+        // 親指の修飾キー（Space/Shift と BSPC/Ctrl）。
         // 押したまま別のキーを押して離せば、すぐ修飾キーとして効く。
-        // quick-tap を付けないのは、Tab の直後に押し直しても Shift にするため。
+        // quick-tap を付けないのは、Space の直後に押し直しても Shift にするため。
         thumb_mod: thumb_mod {
             compatible = "zmk,behavior-hold-tap";
             #binding-cells = <2>;
@@ -164,7 +164,7 @@
                         &kp L       &kp U       &kp F       &kp MINUS           &kp K       &kp W       &kp R       &kp Y       
 &kp Q       &kp E       &hml LGUI I &hml LALT A &hml LCTRL O &comma_dot        &kp G       &hmr RCTRL T &hmr RALT N &hmr RGUI S &kp H      &kp P       
             &kp Z       &kp X       &kp C       &kp V                                       &kp D       &kp M       &kp J       &kp B       
-                                                &lt 1 BSPC   &thumb_mod LCTRL RET   &thumb_mod RSHFT TAB   &lt 2 SPACE 
+                                                &thumb_mod LCTRL BSPC   &lt 1 RET   &lt 2 TAB   &thumb_mod RSHFT SPACE 
             >;
         };
 
@@ -173,7 +173,7 @@
                         &kp N1      &kp N2      &kp N3      &trans              &kp CARET   &kp LT      &kp EQUAL   &kp GT      
 &kp TILDE   &kp N0      &hml LGUI N4 &hml LALT N5 &hml LCTRL N6 &kp DOT         &kp UNDER   &hmr RCTRL PLUS &hmr RALT MINUS &hmr RGUI STAR &kp FSLH &kp PRCNT 
             &kp DLLR    &kp N7      &kp N8      &kp N9                                      &kp EXCL    &kp QMARK   &kp COLON   &kp SEMI    
-                                                &trans      &trans              &kp LS(TAB) &lt 6 SPACE 
+                                                &trans      &none               &kp LS(TAB) &lt 6 SPACE 
             >;
         };
 
@@ -182,7 +182,7 @@
                         &kp LBKT    &kp DQT     &kp RBKT    &kp AMPS            &kp HOME    &kp ESC     &kp UP      &kp END     
 &kp AT      &kp HASH    &hml LGUI LPAR &hml LALT SQT &hml LCTRL RPAR &kp PIPE  &kp LANG2   &kp LEFT    &kp DOWN    &kp RIGHT   &kp LANG1   &kp PSCRN  
             &kp BSLH    &kp LBRC    &kp GRAVE   &kp RBRC                                    &kp PG_UP   &kp PG_DN   &kp DEL     &caps_word  
-                                                &kp LSHFT   &trans              &trans      &trans      
+                                                &trans      &kp LSHFT           &none       &trans      
             >;
         };
 
